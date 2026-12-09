@@ -1,0 +1,21 @@
+[project]
+name = "day8-agent-from-scratch"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "dattadare", email = "uniquex.xix@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "httpx>=0.29.0",
+    "openai>=3.66.0",
+    "pydantic>=2.14.4",
+]
+
+[project.scripts]
+day8-agent-from-scratch = "day8_agent_from_scratch:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
